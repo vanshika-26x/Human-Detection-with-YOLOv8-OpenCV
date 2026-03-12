@@ -1,0 +1,1 @@
+# Human-Detection-with-YOLOv8-OpenCV
